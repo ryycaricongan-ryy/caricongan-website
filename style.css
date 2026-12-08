@@ -353,3 +353,25 @@ footer p {
   padding: 15px;
   box-sizing: border-box;
 }
+
+.product-info h3 {
+  margin-block: 6px 8px;
+  font-size: 1.2rem;
+  line-height: 1.25;
+}
+
+.product-size,
+.product-description {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.product-size {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.product-price {
+  margin-top: 12px;
+  font-weight: bold;
+}
